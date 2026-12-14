@@ -267,13 +267,3 @@ The **Retail Sales Inventory Management System** provides an effective approach 
 By integrating Python, CSV, JSON, Pandas, SQLite and Matplotlib, the application simplifies data processing, inventory monitoring and business reporting.
 
 This project demonstrates practical skills in Python development, database management, data analysis, visualization, error handling, logging and automated testing.
-
----
-
-**Project Name:** Retail Sales Inventory Management System
-
-**Programming Language:** Python
-
-**Database:** SQLite
-
-**Repository:** GitHub

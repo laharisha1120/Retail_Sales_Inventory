@@ -1,0 +1,16 @@
+product_id,name,category,price,stock,supplier
+P001,Basmati Rice 5kg,Grocery,450,60,Agro Foods
+P002,Sunflower Oil 1L,Grocery,160,14,Agro Foods
+P003,Toor Dal 1kg,Grocery,140,35,Agro Foods
+P004,Green Tea 100 bags,Beverages,220,8,LeafCo
+P005,Instant Coffee 200g,Beverages,380,25,LeafCo
+P006,Notebook A4 (pack of 5),Stationery,250,40,PaperPlus
+P007,Gel Pen (box of 10),Stationery,90,5,PaperPlus
+P008,Bath Soap (pack of 4),Personal Care,150,50,CleanCare
+P009,Shampoo 340ml,Personal Care,310,18,CleanCare
+P010,LED Bulb 9W,Electrical,110,70,BrightLite
+P011,Extension Board,Electrical,420,12,BrightLite
+P012,Biscuits Family Pack,Snacks,60,90,CrunchIt
+P003,Toor Dal 1kg (duplicate),Grocery,145,30,Agro Foods
+P013,Mystery Item,Snacks,,20,CrunchIt
+P014,Broken Stock Item,Snacks,40,abc,CrunchIt

@@ -1,0 +1,6 @@
+product_id,name,category,price,stock,supplier,shortfall
+P007,Gel Pen (box of 10),Stationery,90.0,5,PaperPlus,15
+P004,Green Tea 100 bags,Beverages,220.0,8,LeafCo,12
+P011,Extension Board,Electrical,420.0,12,BrightLite,8
+P002,Sunflower Oil 1L,Grocery,160.0,14,Agro Foods,6
+P009,Shampoo 340ml,Personal Care,310.0,18,CleanCare,2

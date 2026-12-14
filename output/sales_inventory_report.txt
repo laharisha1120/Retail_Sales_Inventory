@@ -1,0 +1,43 @@
+==============================================================
+  RETAIL SALES AND INVENTORY REPORT
+  Generated: 2026-12-14
+==============================================================
+
+OVERALL
+  Transactions : 155
+  Units sold   : 504
+  Revenue      : 96,740.50
+
+MONTHLY REVENUE (months with no sales shown as 0)
+  month  revenue  units_sold
+2025-01  17591.0          82
+2025-02  20457.5          99
+2025-03  14012.0          89
+2025-04      0.0           0
+2025-05  19806.5         110
+2025-06  24873.5         124
+
+TOP 5 PRODUCTS BY UNITS SOLD
+product_id                  name  units_sold  revenue
+      P012  Biscuits Family Pack          74   4293.0
+      P003          Toor Dal 1kg          72   9674.0
+      P002      Sunflower Oil 1L          69  10504.0
+      P008 Bath Soap (pack of 4)          45   6607.5
+      P007   Gel Pen (box of 10)          43   3645.0
+
+REVENUE BY CATEGORY
+     category  revenue
+      Grocery  37390.5
+    Beverages  20668.0
+Personal Care  19038.5
+   Electrical   7755.5
+   Stationery   7595.0
+       Snacks   4293.0
+
+LOW-STOCK ALERTS (stock <= 20)
+product_id                name  stock  shortfall   supplier
+      P007 Gel Pen (box of 10)      5         15  PaperPlus
+      P004  Green Tea 100 bags      8         12     LeafCo
+      P011     Extension Board     12          8 BrightLite
+      P002    Sunflower Oil 1L     14          6 Agro Foods
+      P009       Shampoo 340ml     18          2  CleanCare

@@ -1,0 +1,11 @@
+2026-12-14 15:36:29,400 | ERROR   | products.csv record 13 rejected: duplicate product_id 'P003' | {'product_id': 'P003', 'name': 'Toor Dal 1kg (duplicate)', 'category': 'Grocery', 'price': '145', 'stock': '30', 'supplier': 'Agro Foods'}
+2026-12-14 15:36:29,400 | ERROR   | products.csv record 14 rejected: missing price | {'product_id': 'P013', 'name': 'Mystery Item', 'category': 'Snacks', 'price': '', 'stock': '20', 'supplier': 'CrunchIt'}
+2026-12-14 15:36:29,400 | ERROR   | products.csv record 15 rejected: quantity 'abc' is not a whole number | {'product_id': 'P014', 'name': 'Broken Stock Item', 'category': 'Snacks', 'price': '40', 'stock': 'abc', 'supplier': 'CrunchIt'}
+2026-12-14 15:36:29,400 | INFO    | products.csv: 12 products loaded, 3 rejected
+2026-12-14 15:36:29,402 | ERROR   | sales.csv record 136 rejected: unknown product_id 'P999' | {'sale_id': 'S9001', 'product_id': 'P999', 'quantity': '2', 'sale_date': '2025-02-10', 'discount_pct': '0'}
+2026-12-14 15:36:29,402 | ERROR   | sales.csv record 137 rejected: quantity must be positive, got -3 | {'sale_id': 'S9002', 'product_id': 'P001', 'quantity': '-3', 'sale_date': '2025-02-11', 'discount_pct': '0'}
+2026-12-14 15:36:29,402 | ERROR   | sales.csv record 138 rejected: invalid date '2025-13-45' (expected YYYY-MM-DD) | {'sale_id': 'S9003', 'product_id': 'P002', 'quantity': '1', 'sale_date': '2025-13-45', 'discount_pct': '0'}
+2026-12-14 15:36:29,402 | ERROR   | sales.csv record 139 rejected: duplicate sale_id 'S0001' | {'sale_id': 'S0001', 'product_id': 'P001', 'quantity': '1', 'sale_date': '2025-01-05', 'discount_pct': '0'}
+2026-12-14 15:36:29,402 | ERROR   | sales.csv record 140 rejected: discount must be between 0 and 100, got 150.0 | {'sale_id': 'S9004', 'product_id': 'P005', 'quantity': '2', 'sale_date': '2025-03-03', 'discount_pct': '150'}
+2026-12-14 15:36:29,402 | INFO    | sales.csv: 135 sales loaded, 5 rejected
+2026-12-14 15:36:29,403 | INFO    | sales.json: 20 sales loaded, 0 rejected

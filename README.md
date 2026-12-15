@@ -1,5 +1,7 @@
 # Retail Sales Inventory Management System
 
+# Surya Laharisha - 23211A05V1
+
 ## Project Overview
 
 The **Retail Sales Inventory Management System** is a Python-based application designed to manage retail product information, monitor inventory levels and analyze sales performance.
@@ -193,21 +195,6 @@ python scripts/generate_sample_data.py
 
 The generated sample data can be used for testing the application's data processing and analysis functionality.
 
-## Running Unit Tests
-
-Execute the following command from the project root directory:
-
-```bash
-python -m unittest discover -s tests -v
-```
-
-The automated tests cover:
-
-- Sales analysis functionality.
-- Data loading operations.
-- Input validation.
-- Handling of invalid records.
-
 ## Input and Output
 
 ### Input Files
@@ -267,3 +254,5 @@ The **Retail Sales Inventory Management System** provides an effective approach 
 By integrating Python, CSV, JSON, Pandas, SQLite and Matplotlib, the application simplifies data processing, inventory monitoring and business reporting.
 
 This project demonstrates practical skills in Python development, database management, data analysis, visualization, error handling, logging and automated testing.
+
+
